@@ -6,7 +6,7 @@
     <link rel="stylesheet" type="text/css" href="NavBar.css">
     <link rel="stylesheet" type="text/css" href="Footer.css">
     <link rel="stylesheet" type="text/css" href="indexStyle.css">
-    <link rel="stylesheet" type="text/css" href="stateSlider.css">
+    <link rel="stylesheet" type="text/css" href="stateBtnStyle.css">
     <link rel="icon" type="image/x-icon" href="Images/Logo/MarlowbyWebsite-Icon.png">
     <title>Marlowby/Home</title>
 </head>
@@ -131,150 +131,72 @@
     </div>
     <div class="blueLine">_</div>
     
-    <!--States' Slider-->
+    <div class="cityArrows">
+        <button class="sliderArrow leftArrow" onclick="slideStates(-1)">
+           &#9664;
+        </button>
+        <button class="sliderArrow downArrow" onclick="slideStates(1)">      
+	        &#9654;
+        </button>
+    </div>
+    
+    <!--State Buttons-->
     <div class="sumInfo">
         <p>Select a state flag and see which cities we have to offer, within it.</p>
     </div>
     <hr>
-    <div id="stateSlider">
-        <button class="sliderArrow leftArrow" onclick="slideStates(-1)">
-            &#10094;
-        </button>
-        <ul class="stateBox" id="stateList">
+    <div id="stateBtn">
+        <button class="stateArrows" type="button" aria-label="Toggle navigation" aria-expanded="false">
+            <span>&#10095;</span>
+            <span>Select a state</span>
+        </button>   
+        <ul class="stateList">
             <li class="stateFlag">
-                <a href="Cities.html"><img src="Images/State Flags/az.jpg" alt="Arizona">
+                <a href="Cities-AZ.html"><img src="Images/State Flags/az.jpg" alt="Arizona">
                     <h1>Arizona</h1>
                 </a>
             </li>
             <li class="stateFlag">
-                <a href="Cities.html"><img src="Images/State Flags/ca.jpg" alt="California">
+                <a href="Cities-CA.html"><img src="Images/State Flags/ca.jpg" alt="California">
                     <h1>California</h1>
                 </a>
             </li>
             <li class="stateFlag">
-                <a href="Cities.html"><img src="Images/State Flags/co.jpg" alt="Colorado">
+                <a href="Cities-CO.html"><img src="Images/State Flags/co.jpg" alt="Colorado">
                     <h1>Colorado</h1>
                 </a>
             </li>
             <li class="stateFlag">
-                <a href="Cities.html"><img src="Images/State Flags/fl.jpg" alt="Florida">
+                <a href="Cities-FL.html"><img src="Images/State Flags/fl.jpg" alt="Florida">
                     <h1>Florida</h1>
                 </a>
             </li>
             <li class="stateFlag">
-                <a href="Cities.html"><img src="Images/State Flags/ga.jpg" alt="Georgia">
-                    <h1>Georgia</h1>
-                </a>
-            </li>
-            <li class="stateFlag">
-                <a href="Cities.html"><img src="Images/State Flags/il.jpg" alt="Illinois">
-                    <h1>Illinois</h1>
-                </a>
-            </li>
-            <li class="stateFlag">
-                <a href="Cities.html"><img src="Images/State Flags/in.jpg" alt="Indiana">
-                    <h1>Indiana</h1>
-                </a>
-            </li>
-                  <li class="stateFlag">
-                <a href="Cities.html"><img src="Images/State Flags/md.jpg" alt="Maryland">
-                    <h1>Maryland</h1>
-                </a>
-            </li>
-            <li class="stateFlag">
-                <a href="Cities.html"><img src="Images/State Flags/ma.jpg" alt="Massachusetts">
-                    <h1>Massachusetts</h1>
-                </a>
-            </li>
-            <li class="stateFlag">
-                <a href="Cities.html"><img src="Images/State Flags/mi.jpg" alt="Michigan">
-                    <h1>Michigan</h1>
-                </a>
-            </li>
-            <li class="stateFlag">
-                <a href="Cities.html"><img src="Images/State Flags/mn.jpg" alt="Minnesota">
-                    <h1>Minnesota</h1>
-                </a>
-            </li>
-            <li class="stateFlag">
-                <a href="Cities.html"><img src="Images/State Flags/mo.jpg" alt="Montana">
-                    <h1>Montana</h1>
-                </a>
-            </li>
-            <li class="stateFlag">
-                <a href="Cities.html"><img src="Images/State Flags/nc.jpg" alt="North Carolina">
+                <a href="Cities-NC.html"><img src="Images/State Flags/nc.jpg" alt="North Carolina">
                     <h1>North Carolina</h1>
                 </a>
             </li>
             <li class="stateFlag">
-                <a href="Cities.html"><img src="Images/State Flags/ne.jpg" alt="Nebraska">
-                    <h1>Nebraska</h1>
-                </a>
-            </li>
-            <li class="stateFlag">
-                <a href="Cities.html"><img src="Images/State Flags/nm.jpg" alt="New Mexico">
-                    <h1>New Mexico</h1>
-                </a>
-            </li>
-            <li class="stateFlag">
-                <a href="Cities.html"><img src="Images/State Flags/nv.jpg" alt="Nevada">
-                    <h1>Nevada</h1>
-                </a>
-            </li>
-            <li class="stateFlag">
-                <a href="Cities.html"><img src="Images/State Flags/ny.jpg" alt="New York">
-                    <h1>New York</h1>
-                </a>
-            </li>
-            <li class="stateFlag">
-                <a href="Cities.html"><img src="Images/State Flags/oh.jpg" alt="Ohio">
-                    <h1>Ohio</h1>
-                </a>
-            </li>
-            <li class="stateFlag">
-                <a href="Cities.html"><img src="Images/State Flags/ok.jpg" alt="Oklahoma">
+                <a href="Cities-OK.html"><img src="Images/State Flags/ok.jpg" alt="Oklahoma">
                     <h1>Oklahoma</h1>
                 </a>
             </li>
             <li class="stateFlag">
-                <a href="Cities.html"><img src="Images/State Flags/or.jpg" alt="Oregon">
-                    <h1>Oregon</h1>
-                </a>
-            </li>
-            <li class="stateFlag">
-                <a href="Cities.html"><img src="Images/State Flags/pa.jpg" alt="Pennsylvania">
-                    <h1>Pennsylvania</h1>
-                </a>
-            </li>
-            <li class="stateFlag">
-                <a href="Cities.html"><img src="Images/State Flags/tn.jpg" alt="Tennessee">
+                <a href="Cities-TN.html"><img src="Images/State Flags/tn.jpg" alt="Tennessee">
                     <h1>Tennessee</h1>
                 </a>
             </li>
             <li class="stateFlag">
-                <a href="Cities.html"><img src="Images/State Flags/tx.jpg" alt="Texas">
+                <a href="Cities-TX.html"><img src="Images/State Flags/tx.jpg" alt="Texas">
                     <h1>Texas</h1>
                 </a>
             </li>
-            <li class="stateFlag">
-                <a href="Cities.html"><img src="Images/State Flags/va.jpg" alt="Virginia">
-                    <h1>Virginia</h1>
-                </a>
-            </li>
-            <li class="stateFlag">
-                <a href="Cities.html"><img src="Images/State Flags/wa.jpg" alt="Washington">
-                    <h1>Washington</h1>
-                </a>
-            </li>
-            <li class="stateFlag">
-                <a href="Cities.html"><img src="Images/State Flags/wi.jpg" alt="Wisconsin">
-                    <h1>Wisconsin</h1>
+             <li class="stateFlag">
+                <a href="Cities-Others.html"><img src="Images/State Flags/tx.jpg" alt="Others">
+                    <h1>Others</h1>
                 </a>
             </li>
         </ul>
-        <button class="sliderArrow rightArrow" onclick="slideStates(1)">
-            &#10095;
-        </button>
     </div>
     <hr>
 
@@ -302,16 +224,59 @@
         </div>
 
     <!--Box Showing-->
-    <div class="boxShow">
-        <img src="Images/Logo/MarlowbyWebsite-Icon.png">
-        <div class="boxShowInfo">
+    <div class="promo">
+        <img class="boxPhoto1" src="Images/State Flags/az.jpg">
+        <div class="promoInfo">
             <h1>What you can expect in your box!</h1>
             <div class="greenLine">_</div>
+            <button class="plans">Regular Plan</button>
+            <button class="plans">Food Plan</button>
             <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum. Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum.</p>
-            <button><a href="subscription.html">Start exploring</a></button>
+            <h2>What's inside, each Box:</h2>
+            <div class="regular">
+                <ul>
+                    <li>Our information card, about the city's hisory and uniqeness.</li>
+                    <li>City landmark and historic site souvenirs.</li>
+                    <li>Items from Local Businesses.</li>
+                    <li>A popular city snack.</li>
+                </ul>
+            </div>
+            <div class="food">
+                <ul>
+                    <li>Our information card, about the city's hisory and uniqeness.</li>
+                    <li>Top City's Main Foods</li>
+                    <li>Baked goods from Local Restaurants.</li>
+                    <li>Two popular city snack.</li>
+                </ul>
+            </div>
         </div>
     </div>
-    <div style="margin-top: 25px;" class="orangeLine">_</div>
+
+    <!--Why Buy-->
+    <div class="promo">
+        <div class="promoInfo">
+            <h1>Why you'll love what's inside!</h1>
+            <div class="orangeLine">_</div>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum. Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum.</p>
+            <h2>It's a wonderful way to:</h2>
+            <ul>
+                <li>Discover hidden gems.</li>
+                <li>Support local businesses.</li>
+                <li>Learn something new, about the different parts of the USA.</li>
+                <li>Enjoy a taste of each city's life.</li>
+                <li>Give someone a unique and thoughtful gift.</li>
+            </ul>
+            <h2>The best part? You won't know exactly what's inside until you open it!</h2>
+        </div>
+        <img class="boxPhoto2" src="Images/State Flags/az.jpg">
+    </div>
+    <div class="sumInfo">
+        <h1>Ready to discover more about the cities?</h1>
+        <p>Treat yourself or surprise someone special by sharing a little local love and enjoy exploring everything the USA has to offer.</p>
+        <h1>Order your Mystery Box today and let the discoveries begin!</h1>
+        <button><a href="subscription.html">Start exploring today!</a></button>
+    </div>
+    <br>
 
     <!--Footer-->
     <footer>
@@ -346,6 +311,7 @@
 
     <script src="logInScripts.js"></script>
     <script src="NavBarScript.js"></script>
-    <script src="sliderScripts.js"></script>
+    <script src="indexScript.js"></script>
+    <script src="stateBtnScript.js"></script>
 </body>
 </html>

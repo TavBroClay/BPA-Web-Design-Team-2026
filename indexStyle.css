@@ -1,4 +1,4 @@
-/* Header */
+/* Header Text */
 .sumInfo {
     text-align: center;
 }
@@ -10,6 +10,25 @@
 }
 .sumInfo p {
     font-size: 20px;
+}
+.sumInfo button {
+    margin-top: 10px;
+    padding: 1.5rem;
+    background-color: rgb(247 148 30);
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+}
+.sumInfo button a {
+   text-decoration: none;
+   font-family: "Century Gothic", sans-serif;
+   font-size: 1.5rem;
+   font-weight: bold;
+   color: white;
+   transition: 0.5s;
+}
+.sumInfo button a:hover {
+    font-size: 1.75rem;
 }
 
 /* City Slider */
@@ -95,7 +114,7 @@ input[name="r"]{
     height: 15px;
     background-color: white;
 }
-.switchBar:active {
+.switchBar.active {
     background-color: white;
 }
 
@@ -129,39 +148,32 @@ input[name="r"]{
 }
 
 /* Box showing */
-.boxShow {
+.promo {
     display: flex;
-    gap: 25px;
     margin-top: 25px;
 }
-.boxShow h1 {
+.promo h1 {
     font-size: 50px;
     font-weight: bold;
     margin-top: 40px;
     margin-bottom: 25px;
 }
-.boxShow img {
-    width: 500px;
+.promo img {
+    width: auto;
     height: 500px;
-    border-radius: 5px;
 }
-.boxShow button {
-    margin-top: 25px;
-    padding: 1rem;
-    background-color: rgb(247 148 30);
-    border: none;
-    border-radius: 15px;
-    cursor: pointer;
+.boxPhoto1 {
+    border: 5px solid rgb(104 173 69);
+    border-left: 0;
+    border-radius: 0 15px 15px 0;
 }
-.boxShow button a {
-   text-decoration: none;
-   font-family: "Century Gothic", sans-serif;
-   font-size: 1.25rem;
-   font-weight: bold;
-   color: white;
+.boxPhoto2 {
+    border: 5px solid rgb(247 148 30);
+    border-right: 0;
+    border-radius: 15px 0 0 15px;
 }
-.boxShow button:hover {
-    background-color: rgb(247 148 30);
+.promoInfo {
+    margin: 0 50px;
 }
 
 /* MOBILE friendly */
@@ -206,28 +218,18 @@ input[name="r"]{
     }
 
     /* Box Showing */
-    .boxShow {
+    .promo {
         flex-wrap: wrap;
     }
-    .boxShow img {
+    .promo img {
     width: 100%;
     height: auto;
     }
-    .boxShow h1 {
+    .promo h1 {
     font-size: 35px;
     font-weight: bold;
     text-align: center;
     margin-top: 2px;
     padding: 0 15px;
-    }
-    .boxShow p {
-        padding: 0 15px;
-        margin-bottom: 0;
-    }
-    .boxShow button{
-        width: 100%;
-        text-align: center;
-        margin: 1rem 0;
-        border-radius: 0;
     }
 }
