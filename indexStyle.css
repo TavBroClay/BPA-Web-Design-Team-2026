@@ -14,7 +14,7 @@
 .sumInfo button {
     margin-top: 10px;
     padding: 1.5rem;
-    background-color: rgb(247 148 30);
+    background-color: rgb(79 129 189);
     border: none;
     border-radius: 15px;
     cursor: pointer;
@@ -163,20 +163,31 @@ input[name="r"]{
     height: 500px;
 }
 .boxPhoto1 {
-    border: 5px solid rgb(104 173 69);
-    border-left: 0;
+    /*border: 5px solid rgb(104 173 69);
+    border-left: 0;*/
     border-radius: 0 15px 15px 0;
 }
 .boxPhoto2 {
-    border: 5px solid rgb(247 148 30);
-    border-right: 0;
+    /*border: 5px solid rgb(247 148 30);
+    border-right: 0;*/
     border-radius: 15px 0 0 15px;
+}
+.mobilePhoto2 {
+    display: none;
 }
 .promoInfo {
     margin: 0 50px;
 }
+.CC1 {
+    margin-bottom: 0.25rem;
+    border: 5px solid rgb(104 173 69);
+}
+.CC2 {
+    margin-bottom: 0.25rem;
+    border: 5px solid rgb(247 148 30);
+}
 
-/* MOBILE friendly */
+/* Mobile friendly */
 @media screen and (max-width: 750px) {
 
     /* Header */
@@ -185,6 +196,9 @@ input[name="r"]{
     }
     .sumInfo p {
         padding: 0 10px;
+    }
+    .sumInfo button {
+        background-color: rgb(104 173 69);
     }
 
     /* City Slider */
@@ -222,14 +236,30 @@ input[name="r"]{
         flex-wrap: wrap;
     }
     .promo img {
-    width: 100%;
-    height: auto;
+        width: 100%;
+        height: auto;
+    }
+    .boxPhoto1 {
+        border-radius: 0;
+        border-top: 10px solid rgb(104 173 69);
+        border-bottom: 10px solid rgb(247 148 30);
+    }
+    .boxPhoto2 {
+        display: none;
+    }
+    .mobilePhoto2 {
+        display: block;
+        border-top: 10px solid rgb(104 173 69);
+        border-bottom: 10px solid rgb(247 148 30);
     }
     .promo h1 {
-    font-size: 35px;
-    font-weight: bold;
-    text-align: center;
-    margin-top: 2px;
-    padding: 0 15px;
+        font-size: 35px;
+        font-weight: bold;
+        text-align: center;
+        margin-top: 2px;
+        padding: 0 15px;
+    }
+    .CC1, .CC2 {
+        border: 5px solid rgb(79 129 189);
     }
 }
