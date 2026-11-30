@@ -36,6 +36,9 @@
     color: rgb(28 117 188);
     cursor: pointer;
 }
+#Arizona {
+    margin-left: 55px;
+}
 
 /* ARROW BUTTONS */
 .stateArrows {
@@ -78,5 +81,8 @@
     }
     .stateFlag a {
         color: white;
+    }
+    #Arizona {
+        margin-left: 0;
     }
 }
