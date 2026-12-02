@@ -27,6 +27,10 @@ label{
     font-size: 16px;
     padding: 10px 20px;
     margin-top: 5px;
+    cursor: pointer;
+}
+#checkoutConfirmation{
+    text-align: center;
 }
 .checkoutPage{
     display: flex;
