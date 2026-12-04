@@ -54,14 +54,14 @@
     z-index: 1;
 }
 .cityInfo h1 {
-    margin-top: 470px;
+    margin-top: 450px;
     margin-bottom: 0;
     font-size: 70px;
 }
 .cityInfo p {
     font-family: Arial, Helvetica, sans-serif;
     margin-top: 5px;
-    font-size: 20px;
+    font-size: 25px;
     width: 50%;
 }
 .cityInfo button {
