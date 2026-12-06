@@ -178,6 +178,25 @@ input[name="r"]{
 .promoInfo {
     margin: 0 50px;
 }
+.promoInfo button {
+    padding: .75rem;
+    margin: 0.25rem;
+    font-family: "Century Gothic", sans-serif;
+    background-color: rgb(104 173 69);
+    font-size: 1rem;
+    font-weight: bold;
+    color: white;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: 0.30s;
+}
+.promoInfo button:hover {
+    padding: 1rem;
+}
+#food {
+    display: none;
+}
 .CC1 {
     margin-bottom: 0.25rem;
     border: 5px solid rgb(104 173 69);
