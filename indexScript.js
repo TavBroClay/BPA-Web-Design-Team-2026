@@ -38,4 +38,18 @@ citySlider.addEventListener("mouseleave", startAutoSlide);
 showSlide(0);
 startAutoSlide();
 
-/*Promotion Buttons*/
+/*Promo Buttons*/
+const defPlan = document.querySelector("#planR")
+const foodPlan = document.querySelector("#planF")
+const defList = document.querySelector("#regular")
+const foodList = document.querySelector("#food")
+
+defPlan.addEventListener("click", event =>{
+    defList.style.display = "block"
+    foodList.style.display = "none"
+})
+
+foodPlan.addEventListener("click", event =>{
+    defList.style.display = "none"
+    foodList.style.display = "block"
+})
