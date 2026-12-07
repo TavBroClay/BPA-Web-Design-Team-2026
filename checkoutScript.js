@@ -203,30 +203,41 @@ function goHome(){
 }
 
 document.addEventListener("submit", function verifySub(){
-    event.preventDefault()
-    const confirm = document.getElementById("checkoutConfirmation")
-    const exp = document.getElementById("expiration").value
+    event.preventDefault();
+    const confirm = document.getElementById("checkoutConfirmation");
+    const exp = document.getElementById("expiration").value;
     const now = new Date();
     const currentYear = now.getFullYear();
     const currentMonth = now.getMonth();
     if(exp){
-        const [year, month] = value.split('-');
+        const [yearStr, monthStr] = exp.split('-');
+        const year = parseInt(yearStr, 10);
+        const month = parseInt(monthStr, 10);
         if (year <= currentYear){
-            if(year = currentYear){
-                if(month < currentMonth){
+            if(year == currentYear){
+                if(month < currentMonth + 1){
                     confirm.style.color = "red";
                     confirm.innerHTML = "Invalid Credit Card. Please check information, or try a different card.";
                 }
             }
-            else if (year < currentYear){
+            else{
                 confirm.style.color = "red";
                 confirm.innerHTML = "Invalid Credit Card. Please check information, or try a different card.";
             }
         }
         else{
             confirm.style.color = "green";
-            confirm.innerHTML = "Thank you for Subscribing! Returning to Home Page..."
+            confirm.innerHTML = "Thank you for Subscribing! Returning to Home Page...";
+            if (chosenSub == "subscription1"){
+                localStorage.setItem("subbed1", "true");
+            }
+            else if (chosenSub == "subscription2"){
+                localStorage.setItem("subbed2", "true");
+            }
+            else{
+                localStorage.setItem("subbed3", "true");
+            }
             setTimeout(goHome, 3000);
         }
     }
-})
+});

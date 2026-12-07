@@ -11,51 +11,82 @@
     </style>
 </head>
 <body>
-    <nav>
-        <a href="index.html"><img src="Images/Logo/Marlowby Website-NavLogo.png" translate="Marlowby"></a>
-        <button class="hamburger" type="button" aria-label="Toggle navigation" aria-expanded="false">
-            <span class="bar"></span>
-            <span class="bar"></span>
-            <span class="bar"></span>
-         </button>
-        <ul class="navLinkes">
-            <li id="welcomeMessage"></li>
-            <hr>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="Cities.html">Cities</a></li>
-            <li><a href="AboutUs.html">About</a></li>
-            <li style="padding: 1.25rem 25px;" class="activePage">Subscriptions</li>
-            <li><a style="padding-right: 25px;" href="Login.html" id="loginNav">Login</a></li>
-        </ul>
-    </nav>
-    <div class="greenLine">_</div>
-    <div class="orangeLine">_</div>
-    <div class="blueLine">_</div>
-    
-    <div class="subscriptionPage">
-        <div id="subscription1" class="subscription">
-            <!-- Random City -->
-            <h1>Subscription 1</h1>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-            <h2>$9.99/month</h2>
-            <a id="subscribeButton1" class="subscribeButton" href="checkout.html">Subscribe</a>
-        </div>
-        <div id="subscription2" class="subscription">
-            <!-- Specific City -->
-            <h1>Subscription 2</h1>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-            <h2>$14.99/month</h2>
-            <a id="subscribeButton2" class="subscribeButton" href="checkout.html">Subscribe</a>
-        </div>
-        <div id="subscription3" class="subscription">
-            <!-- Food Subscription -->
-            <h1>Subscription 3</h1>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-            <h2>$19.99/month</h2>
-            <a id="subscribeButton3" class="subscribeButton" href="checkout.html">Subscribe</a>
+    <div class="mainPage">
+        <nav>
+            <a href="index.html"><img src="Images/Logo/Marlowby Website-NavLogo.png" translate="Marlowby"></a>
+            <button class="hamburger" type="button" aria-label="Toggle navigation" aria-expanded="false">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <ul class="navLinkes">
+                <li id="welcomeMessage"></li>
+                <hr>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="Cities.html">Cities</a></li>
+                <li><a href="AboutUs.html">About</a></li>
+                <li style="padding: 1.25rem 25px;" class="activePage">Subscriptions</li>
+                <li><a style="padding-right: 25px;" href="Login.html" id="loginNav">Login</a></li>
+            </ul>
+        </nav>
+        <div class="greenLine">_</div>
+        <div class="orangeLine">_</div>
+        <div class="blueLine">_</div>
+        
+        <div class="subscriptionPage">
+            <!-- <button id="subTest1" onclick="localStorage.setItem('subbed1', 'true')">test sub 1</button> -->
+            <!-- <button id="subTest2" onclick="localStorage.setItem('subbed2', 'true')">test sub 2</button> -->
+            <!-- <button id="subTest3" onclick="localStorage.setItem('subbed3', 'true')">test sub 3</button> -->
+            <div id="subscription1" class="subscription">
+                <!-- Random City -->
+                <h1>Subscription 1</h1>
+                <h3>Explore a random City every month!</h3>
+                <p>
+                    Each box includes:
+                    <ul style="text-align:left; line-height: 2;">
+                        <li>Our information card, about the city's history and uniqueness</li>
+                        <li>City landmark and historic site souvenirs</li>
+                        <li>Items from Local Businesses</li>
+                        <li>A popular city snack</li>
+                    </ul>
+                </p>
+                <h2>$9.99/month</h2>
+                <div id="subButton1" class="subscribeButton"><a id="subscribeButton1" class="subscribeButton" href="checkout.html">Subscribe</a></div>
+            </div>
+            <div id="subscription2" class="subscription">
+                <!-- Specific City -->
+                <h1>Subscription 2</h1>
+                <h3>Explore a City of your choice every month!</h3>
+                <p>
+                    Each box includes:
+                    <ul style="text-align:left; line-height: 2;">
+                        <li>Our information card, about the city's history and uniqueness</li>
+                        <li>City landmark and historic site souvenirs</li>
+                        <li>Items from Local Businesses</li>
+                        <li>A popular city snack</li>
+                    </ul>
+                </p>
+                <h2>$14.99/month</h2>
+                <div id="subButton2" class="subscribeButton"><a id="subscribeButton2" class="subscribeButton" href="checkout.html">Subscribe</a></div>
+            </div>
+            <div id="subscription3" class="subscription">
+                <!-- Food Subscription -->
+                <h1>Subscription 3</h1>
+                <h3>Explore a City's food every month!</h3>
+                <p>
+                    Each box includes:
+                    <ul style="text-align:left; line-height: 2;">
+                        <li>Our information card, about the city's history and uniqueness</li>
+                        <li>Top City's Main Foods</li>
+                        <li>Baked goods from Local Businesses or Restaurants</li>
+                        <li>Two popular city snacks</li>
+                    </ul>
+                </p>
+                <h2>$19.99/month</h2>
+                <div id="subButton3" class="subscribeButton"><a id="subscribeButton3" class="subscribeButton" href="checkout.html">Subscribe</a></div>
+            </div>
         </div>
     </div>
-
     <!--Footer-->
     <footer>
         <div class="footerInfo">
