@@ -117,6 +117,9 @@ input[name="r"]{
 .switchBar.active {
     background-color: white;
 }
+.cityArrows, #mobile {
+    display: none;
+}
 
 /* How it works */
 .steps {
@@ -240,6 +243,23 @@ input[name="r"]{
     }
     .citySliderNav {
         display: none;
+    }
+    .cityArrows {
+        background-color: rgb(28 117 188);
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .cityArrows button{
+        padding: 0 5px;
+        margin: 0 7.5px;
+        font-size: 20px;
+        background-color: transparent;
+        border: none;
+        color: white;
+    }
+    #mobile {
+        display: block;
     }
 
     /* How it works */
