@@ -48,11 +48,14 @@
     display: flex;
     gap: 25px;
 }
-.boxInfo h2 {
+.desktopName, .mobileName {
     font-size: 50px;
     font-weight: bold;
     margin-top: 40px;
     margin-bottom: 15px;
+}
+.mobileName {
+    display: none;
 }
 .boxInfo p {
     margin-right: 25px;
@@ -85,6 +88,53 @@
 .cityList {
     margin-right:70px;
 }
-/*.cityFoodList {
+.cityFoodList {
     display: none;
-}*/
+}
+.plans {
+    margin-top: 15px;
+}
+
+/* Mobile friendly */
+@media screen and (max-width: 750px) {
+    .boxInfo {
+       display: block;
+       align-items: center;
+    }
+    .boxInfo img {
+        width: 100%;
+        height: auto;
+     }
+     .boxInfo hr {
+        margin-right: 0;
+        margin-bottom: 0;
+     }
+     .boxInfo p {
+        margin-right: 30px;
+        margin-left: 30px;
+     }
+     .desktopName {
+        display: none;
+     }
+     .mobileName {
+        display: block;
+        font-size: 45px;
+        margin-top: 0px;
+        margin-bottom: 10px;
+        text-align: center;
+     }
+     .infoR {
+        margin-left: 50px;
+    }
+    .cityBoxList, .cityFoodList {
+        margin-left: 50px;
+    }
+    .cityBoxList {
+        display: block;
+    }
+    .plans {
+        margin-top: 5px;
+        margin-bottom: 15px;
+        margin-left: 45px;
+    }
+}

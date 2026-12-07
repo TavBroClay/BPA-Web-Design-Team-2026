@@ -278,6 +278,12 @@ input[name="r"]{
         margin-top: 2px;
         padding: 0 15px;
     }
+    #planR {
+        margin-left: 35px;
+    }
+    #foodPlanTitle {
+        display: none;
+    }
     .CC1, .CC2 {
         border: 5px solid rgb(79 129 189);
     }
