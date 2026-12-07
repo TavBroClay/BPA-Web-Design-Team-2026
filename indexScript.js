@@ -39,6 +39,8 @@ showSlide(0);
 startAutoSlide();
 
 /*Promo Buttons*/
+const defTitle = document.querySelector("#defPlanTitle")
+const foodTitle = document.querySelector("#foodPlanTitle")
 const defPlan = document.querySelector("#planR")
 const foodPlan = document.querySelector("#planF")
 const defList = document.querySelector("#regular")
@@ -47,9 +49,13 @@ const foodList = document.querySelector("#food")
 defPlan.addEventListener("click", event =>{
     defList.style.display = "block"
     foodList.style.display = "none"
+    defTitle.style.display = "block"
+    foodTitle.style.display = "none"
 })
 
 foodPlan.addEventListener("click", event =>{
     defList.style.display = "none"
     foodList.style.display = "block"
+    defTitle.style.display = "none"
+    foodTitle.style.display = "block"
 })
