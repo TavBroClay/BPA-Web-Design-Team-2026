@@ -71,25 +71,30 @@
 .boxInfo button {
     padding: 1rem;
     background-color: rgb(247 148 30);
+    font-family: "Century Gothic", sans-serif;
+    font-size: 1rem;
+    font-weight: bold;
+    color: white;
     border: none;
     border-radius: 15px;
     cursor: pointer;
+    transition: 0.5s ease;
+}
+.boxInfo button:hover {
+    font-size: 1.25rem;
 }
 .boxInfo button a {
    text-decoration: none;
-   font-family: "Century Gothic", sans-serif;
-   font-size: 1.25rem;
-   font-weight: bold;
    color: white;
 }
 .cityBoxList, .cityBoxList2, .cityBoxList3, .cityBoxList4, .cityBoxList5, .cityBoxList6, .cityBoxList7 {
     display: flex;
 }
-.cityList {
-    margin-right:70px;
-}
 .cityFoodList, .cityFoodList2, .cityFoodList3, .cityFoodList4, .cityFoodList5, .cityFoodList6, .cityFoodList7 {
     display: none;
+}
+.cityList {
+    margin-right:70px;
 }
 .plans {
     margin-top: 15px;
