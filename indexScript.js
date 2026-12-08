@@ -1,8 +1,10 @@
 /*Cities' Slider*/
+const citySlider = document.querySelector("#citySlider");
 const slider = document.querySelector("#citySlider figure");
 const radios = document.querySelectorAll('input[name="r"]');
 const bars = document.querySelectorAll(".switchBar");
-const citySlider = document.querySelector("#citySlider");
+const prevArrow = document.querySelector(".leftArrow");
+const nextArrow = document.querySelector(".rightArrow");
 
 let currentCity = 0;
 let autoSlide;
@@ -18,6 +20,10 @@ function nextSlide() {
     let next = (currentCity + 1) % radios.length;
     showSlide(next);
 }
+function prevSlide() {
+    let prev = (currentCity - 1) % radios.length;
+    showSlide(prev);
+}
 function startAutoSlide() {
     clearInterval(autoSlide);
     autoSlide = setInterval(nextSlide, 5000);
@@ -32,6 +38,14 @@ radios.forEach((radio, index) => {
             startAutoSlide();
         }
     });
+});
+prevArrow.addEventListener("click", function() {
+    prevSlide();
+    startAutoSlide();
+});
+nextArrow.addEventListener("click", function() {
+    nextSlide();
+    startAutoSlide();
 });
 citySlider.addEventListener("mouseenter", stopAutoSlide);
 citySlider.addEventListener("mouseleave", startAutoSlide);
