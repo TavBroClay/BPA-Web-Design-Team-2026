@@ -48,7 +48,7 @@
                                 <label for="creditNumber">Credit Card Number</label>
                                 <input id="creditNumber" inputmode="numeric" type="text" minlength="16" maxlength="16" placeholder="1111 2222 3333 4444" required>
                                 <label for="expiration">Expiration Date</label>
-                                <input id="expiration" type="month" max="2050-12" required>
+                                <input id="expiration" inputmode="numeric" type="text" pattern="(0[1-9]|1[0-2])\/?([0-9]{2})" maxlength="5" placeholder = "MM/YY" required>
                                 <br>
                                 <label for="CVV">CVV</label>
                                 <input id="CVV" type="text" placeholder="CVV" minlength="3" maxlength="4" required>
@@ -200,14 +200,13 @@
                             <h2 id="Total">Total: </h2>
                         </div>
                         <input type="submit" id="checkout" value="Checkout">
-                        <p id= "checkoutConfirmation"></p>
+                        <p id= "checkoutConfirmation" style="font-weight:bold;"></p>
                     </fieldset>
                 </fieldset>
             </form>
         </div>
 
     </div>
-    <script src="subscriptionScripts.js"></script>
     <script src="logInScripts.js"></script>
     <script src="NavBarScript.js"></script>
     <script src="checkoutScript.js"></script>

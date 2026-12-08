@@ -60,6 +60,9 @@ input, select{
     padding: 10px 20px;
     margin: 5px 5px;
 }
+.expiration{
+    width: 5rem;
+}
 .checkoutFields{
     background-color: wheat;
     border-color: rgb(28, 117, 188);

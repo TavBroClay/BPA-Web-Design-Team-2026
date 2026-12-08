@@ -202,28 +202,52 @@ function goHome(){
     window.location.href = "index.html";
 }
 
-document.addEventListener("submit", function verifySub(){
+document.addEventListener("submit", function verifySub(event){
     event.preventDefault();
     const confirm = document.getElementById("checkoutConfirmation");
     const exp = document.getElementById("expiration").value;
     const now = new Date();
-    const currentYear = now.getFullYear();
-    const currentMonth = now.getMonth();
+    var currentYearFull = now.getFullYear();
+    var currentYearFullStr = currentYearFull.toString();
+    var currentYear = currentYearFullStr.slice(-2);
+    var currentMonth = now.getMonth();
+    var expMonth = exp.slice(0,3);
+    var expYear = exp.slice(-2);
+
+    currentMonth = parseInt(currentMonth, 10);
+    currentYear = parseInt(currentYear, 10);
+    expMonth = parseInt(expMonth, 10);
+    expYear = parseInt(expYear, 10);
+
     if(exp){
-        const [yearStr, monthStr] = exp.split('-');
-        const year = parseInt(yearStr, 10);
-        const month = parseInt(monthStr, 10);
-        if (year <= currentYear){
-            if(year == currentYear){
-                if(month < currentMonth + 1){
-                    confirm.style.color = "red";
-                    confirm.innerHTML = "Invalid Credit Card. Please check information, or try a different card.";
-                }
+       
+        if (expYear < currentYear){
+            confirm.style.color = "red";
+            confirm.innerHTML = "Invalid Card, please check information and try again, or use a different card.";
+        }
+        else if (expYear == currentYear){
+            if (expMonth < currentMonth + 1){
+            confirm.style.color = "red";
+            confirm.innerHTML = "Invalid Card, please check information and try again, or use a different card.";
             }
             else{
-                confirm.style.color = "red";
-                confirm.innerHTML = "Invalid Credit Card. Please check information, or try a different card.";
+            confirm.style.color = "green";
+            confirm.innerHTML = "Thank you for Subscribing! Returning to Home Page...";
+            if (chosenSub == "subscription1"){
+                localStorage.setItem("subbed1", "true");
             }
+            else if (chosenSub == "subscription2"){
+                localStorage.setItem("subbed2", "true");
+            }
+            else if (chosenSub == "subscription3"){
+                localStorage.setItem("subbed3", "true");
+            }
+            else{
+                confirm.innerHTML = "Invalid subscription selected. Please select another subscription"
+                confirm.style.color = "red";
+            }
+            setTimeout(goHome, 3000);
+        }
         }
         else{
             confirm.style.color = "green";
@@ -234,8 +258,12 @@ document.addEventListener("submit", function verifySub(){
             else if (chosenSub == "subscription2"){
                 localStorage.setItem("subbed2", "true");
             }
-            else{
+            else if (chosenSub == "subscription3"){
                 localStorage.setItem("subbed3", "true");
+            }
+            else{
+                confirm.innerHTML = "Invalid subscription selected. Please select another subscription"
+                confirm.style.color = "red";
             }
             setTimeout(goHome, 3000);
         }
