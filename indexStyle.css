@@ -5,8 +5,8 @@
 .sumInfo h1 {
     font-size: 50px;
     font-weight: bold;
+    margin: 25px;
     margin-top: 40px;
-    margin-bottom: 25px;
 }
 .sumInfo p {
     font-size: 20px;
@@ -197,7 +197,7 @@ input[name="r"]{
 .promoInfo button:hover {
     padding: 1rem;
 }
-#food {
+#food, #foodPlanTitle {
     display: none;
 }
 .CC1 {
@@ -229,7 +229,7 @@ input[name="r"]{
     }
     .cityInfo h1 {
         margin-top: 200px;
-        font-size: 35px;
+        font-size: 32px;
     }
     .cityInfo p {
         display: none;
@@ -298,11 +298,9 @@ input[name="r"]{
         margin-top: 2px;
         padding: 0 15px;
     }
-    #planR {
-        margin-left: 35px;
-    }
-    #foodPlanTitle {
-        display: none;
+    #planBtns {
+        display: flex;
+        justify-content: center;
     }
     .CC1, .CC2 {
         border: 5px solid rgb(79 129 189);

@@ -71,28 +71,33 @@
 .boxInfo button {
     padding: 1rem;
     background-color: rgb(247 148 30);
+    font-family: "Century Gothic", sans-serif;
+    font-size: 1rem;
+    font-weight: bold;
+    color: white;
     border: none;
     border-radius: 15px;
     cursor: pointer;
+    transition: 0.5s ease;
+}
+.boxInfo button:hover {
+    font-size: 1.25rem;
 }
 .boxInfo button a {
    text-decoration: none;
-   font-family: "Century Gothic", sans-serif;
-   font-size: 1.25rem;
-   font-weight: bold;
    color: white;
 }
-.cityBoxList, .cityFoodList {
+.cityBoxList, .cityBoxList2, .cityBoxList3, .cityBoxList4, .cityBoxList5, .cityBoxList6, .cityBoxList7 {
     display: flex;
+}
+.cityFoodList, .cityFoodList2, .cityFoodList3, .cityFoodList4, .cityFoodList5, .cityFoodList6, .cityFoodList7 {
+    display: none;
 }
 .cityList {
     margin-right:70px;
 }
-.cityFoodList {
-    display: none;
-}
 .plans {
-    margin-top: 15px;
+    margin-top: 5px;
 }
 
 /* Mobile friendly */
@@ -123,17 +128,17 @@
         margin-bottom: 10px;
         text-align: center;
      }
-     .infoR {
+     .infoR, .infoR2, .infoR3, .infoR4, .infoR5, .infoR6, .infoR7 {
         margin-left: 50px;
     }
-    .cityBoxList, .cityFoodList {
-        margin-left: 50px;
-    }
-    .cityBoxList {
+    .cityBoxList, .cityBoxList2, .cityBoxList3, .cityBoxList4, .cityBoxList5, .cityBoxList6, .cityBoxList7 {
         display: block;
+        margin-left: 50px;
+    }
+    .cityFoodList, .cityFoodList2, .cityFoodList3, .cityFoodList4, .cityFoodList5, .cityFoodList6, .cityFoodList7 {
+        margin-left: 50px;
     }
     .plans {
-        margin-top: 5px;
         margin-bottom: 15px;
         margin-left: 45px;
     }
