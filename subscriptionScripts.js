@@ -8,13 +8,13 @@ var chosenSub = ""
 
 window.onload = function isSubbed(){
     if(subbed1 == "true"){
-        subButton1.innerHTML = '<button id="subscribeButton1">"Subscribed"</button>';
+        subButton1.innerHTML = 'Subscribed';
     }
     if(subbed2 == "true"){
-        subButton2.innerHTML = '<button id="subscribeButton2">"Subscribed"</button>';
+        subButton2.innerHTML = 'Subscribed';
     }
     if(subbed3 == "true"){
-        subButton3.innerHTML = '<button id="subscribeButton3">"Subscribed"</button>';
+        subButton3.innerHTML = 'Subscribed';
     }
 }
 
@@ -31,18 +31,4 @@ subButton2.addEventListener("click", function chooseSub(){
 subButton3.addEventListener("click", function chooseSub(){
     chosenSub = "subscription3"
     localStorage.setItem("Subscription", chosenSub)
-});
-
-const sub1 = document.getElementById("sub1");
-const sub2 = document.getElementById("sub2");
-const sub3 = document.getElementById("sub3");
-
-sub1.addEventListener("click", function(){
-    localStorage.setItem("subbed1", "true");
-});
-sub2.addEventListener("click", function(){
-    localStorage.setItem("subbed1", "true");
-});
-sub3.addEventListener("click", function(){
-    localStorage.setItem("subbed1", "true");
 });
