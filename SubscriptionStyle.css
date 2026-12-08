@@ -7,11 +7,11 @@ body{
     overflow: hidden;
 }
 
-footer{
+/* footer{
     position: fixed;
     bottom: 0;
     width: 100%;
-}
+} */
 
 .subscriptionPage {
         display: flex;
@@ -46,7 +46,7 @@ footer{
     border-color: rgb(28, 117, 188);
 }
 
-.subscribeButton{
+.subscribeButton, .subscribedButton{
     margin-top: auto;
     padding: 10px 20px;
     font-size: 16px;
@@ -58,12 +58,25 @@ footer{
     text-decoration: none;
 }
 
-#subscribeButton1 {
+#subscribeButton1, #subscribedButton1 {
     background-color: rgb(104, 173, 69);
 }
-#subscribeButton2 {
+#subscribeButton2, #subscribedButton2 {
     background-color: rgb(247, 148, 30);
 }
-#subscribeButton3 {
+#subscribeButton3, #subscribedButton3 {
     background-color: rgb(28, 117, 188);
+}
+
+footer{
+    display: none;
+}
+
+@media screen and (max-width: 786px) {
+    footer{
+        display: block;
+    }
+    body{
+        overflow: scroll;
+    }
 }
