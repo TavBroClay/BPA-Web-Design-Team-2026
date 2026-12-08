@@ -50,8 +50,12 @@ footer hr {
     footer hr {
     margin: 1rem;
     }
+    .footerInfo  {
+        flex-direction: column;
+    }
     .infoGroups {
-        gap: 10px;
-        margin: 0;
+        flex-direction: column;
+        margin: 0 1rem;
+        gap: 0;
     }
 }

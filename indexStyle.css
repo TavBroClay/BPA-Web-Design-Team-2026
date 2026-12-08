@@ -298,8 +298,9 @@ input[name="r"]{
         margin-top: 2px;
         padding: 0 15px;
     }
-    #planR {
-        margin-left: 35px;
+    #planBtns {
+        display: flex;
+        justify-content: center;
     }
     .CC1, .CC2 {
         border: 5px solid rgb(79 129 189);
