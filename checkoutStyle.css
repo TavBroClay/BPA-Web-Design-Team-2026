@@ -87,6 +87,11 @@ input, select{
     }
     .checkoutPage{
         flex-direction: column;
+        margin: 0;
+    }
+    body{
+        background-image: none;
+        overflow: scroll;
     }
 
 }
