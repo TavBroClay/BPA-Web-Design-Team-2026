@@ -84,9 +84,16 @@ input, select{
 
     fieldset{
         width: 82dvw;
+        margin: 0;
     }
     .checkoutPage{
         flex-direction: column;
+    }
+    body{
+        background-image: none;
+        overflow: scroll;
+        margin: 0;
+        padding: 0;
     }
 
 }
