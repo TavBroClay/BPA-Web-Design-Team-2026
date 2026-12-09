@@ -88,6 +88,7 @@ input, select{
     .checkoutPage{
         flex-direction: column;
         margin: 0;
+        transform: translateX(-2%);
     }
     body{
         background-image: none;
