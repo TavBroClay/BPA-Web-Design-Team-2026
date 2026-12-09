@@ -13,9 +13,9 @@ var subbedButton3 = document.getElementById("subscribedButton3");
 var subbed1 = localStorage.getItem("subbed1");
 var subbed2 = localStorage.getItem("subbed2");
 var subbed3 = localStorage.getItem("subbed3");
-var chosenSub = ""
+var chosenSub = "";
 
-var loggedIn = localStorage.getItem("loggedIn")
+var loggedIn = localStorage.getItem("loggedIn");
 
 window.onload = function isSubbed(){
     if(subbed1 == "true" && loggedIn == "true"){
@@ -35,13 +35,13 @@ subButton1.addEventListener("click", function chooseSub(){
 });
 
 subButton2.addEventListener("click", function chooseSub(){
-    chosenSub = "subscription2"
-    localStorage.setItem("Subscription", chosenSub)
+    chosenSub = "subscription2";
+    localStorage.setItem("Subscription", chosenSub);
 });
 
 subButton3.addEventListener("click", function chooseSub(){
-    chosenSub = "subscription3"
-    localStorage.setItem("Subscription", chosenSub)
+    chosenSub = "subscription3";
+    localStorage.setItem("Subscription", chosenSub);
 });
 
 function unsubHover(event){
@@ -49,40 +49,40 @@ function unsubHover(event){
     if (element.className == "subscribedButton"){
         if (element.id == "subscribedButton1"){
             if(subbed1== "true"){
-                subbedButton1.innerHTML = 'Unsubscribe';
+                subscribedButton1.innerHTML = 'Unsubscribe';
                 element.addEventListener("click", function unsubscribe(){
                     localStorage.removeItem("subbed1");
                     button1.innerHTML = '<a id="subscribeButton1" class="subscribeButton" href="checkout.html">Subscribe</a>';
                 });
                 element.addEventListener("mouseout", function unsubHoverOut(){
-                    subbedButton1.innerHTML = 'Subscribed';
+                    subscribedButton1.innerHTML = 'Subscribed';
                 });
             };
-        }
+        };
         if (element.id == "subscribedButton2"){
-            if(subbed1== "true"){
-                subbedButton1.innerHTML = 'Unsubscribe';
+            if(subbed2 == "true"){
+                subscribedButton2.innerHTML = 'Unsubscribe';
                 element.addEventListener("click", function unsubscribe(){
                     localStorage.removeItem("subbed2");
                     button2.innerHTML = '<a id="subscribeButton2" class="subscribeButton" href="checkout.html">Subscribe</a>';
                 });
                 element.addEventListener("mouseout", function unsubHoverOut(){
-                    subbedButton2.innerHTML = 'Subscribed';
+                    subscribedButton2.innerHTML = 'Subscribed';
                 });
             };
-        }
+        };
         if (element.id == "subscribedButton3"){
-            if(subbed1== "true"){
-                subbedButton1.innerHTML = 'Unsubscribe';
+            if(subbed3 == "true"){
+                subscribedButton3.innerHTML = 'Unsubscribe';
                 element.addEventListener("click", function unsubscribe(){
                     localStorage.removeItem("subbed3");
                     button3.innerHTML = '<a id="subscribeButton3" class="subscribeButton" href="checkout.html">Subscribe</a>';
                 });
                 element.addEventListener("mouseout", function unsubHoverOut(){
-                    subbedButton3.innerHTML = 'Subscribed';
+                    subscribedButton3.innerHTML = 'Subscribed';
                 });
             };
-        }
+        };
     };
 
 };
