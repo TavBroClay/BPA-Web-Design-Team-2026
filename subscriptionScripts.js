@@ -49,37 +49,37 @@ function unsubHover(event){
     if (element.className == "subscribedButton"){
         if (element.id == "subscribedButton1"){
             if(subbed1== "true"){
-                subscribedButton1.innerHTML = 'Unsubscribe';
+                subbedButton1.innerHTML = 'Unsubscribe';
                 element.addEventListener("click", function unsubscribe(){
                     localStorage.removeItem("subbed1");
                     button1.innerHTML = '<a id="subscribeButton1" class="subscribeButton" href="checkout.html">Subscribe</a>';
                 });
                 element.addEventListener("mouseout", function unsubHoverOut(){
-                    subscribedButton1.innerHTML = 'Subscribed';
+                    subbedButton1.innerHTML = 'Subscribed';
                 });
             };
         }
         if (element.id == "subscribedButton2"){
             if(subbed1== "true"){
-                subscribedButton1.innerHTML = 'Unsubscribe';
+                subbedButton1.innerHTML = 'Unsubscribe';
                 element.addEventListener("click", function unsubscribe(){
                     localStorage.removeItem("subbed2");
                     button2.innerHTML = '<a id="subscribeButton2" class="subscribeButton" href="checkout.html">Subscribe</a>';
                 });
                 element.addEventListener("mouseout", function unsubHoverOut(){
-                    subscribedButton2.innerHTML = 'Subscribed';
+                    subbedButton2.innerHTML = 'Subscribed';
                 });
             };
         }
         if (element.id == "subscribedButton3"){
             if(subbed1== "true"){
-                subscribedButton1.innerHTML = 'Unsubscribe';
+                subbedButton1.innerHTML = 'Unsubscribe';
                 element.addEventListener("click", function unsubscribe(){
                     localStorage.removeItem("subbed3");
                     button3.innerHTML = '<a id="subscribeButton3" class="subscribeButton" href="checkout.html">Subscribe</a>';
                 });
                 element.addEventListener("mouseout", function unsubHoverOut(){
-                    subscribedButton3.innerHTML = 'Subscribed';
+                    subbedButton3.innerHTML = 'Subscribed';
                 });
             };
         }
