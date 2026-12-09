@@ -92,6 +92,8 @@ input, select{
     body{
         background-image: none;
         overflow: scroll;
+        margin: 0;
+        padding: 0;
     }
 
 }
