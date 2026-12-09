@@ -84,11 +84,10 @@ input, select{
 
     fieldset{
         width: 82dvw;
+        margin: 0;
     }
     .checkoutPage{
         flex-direction: column;
-        margin: 0;
-        transform: translateX(-2%);
     }
     body{
         background-image: none;
