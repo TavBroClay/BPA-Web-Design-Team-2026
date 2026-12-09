@@ -1,0 +1,21 @@
+.green {
+    background-color: rgb(104 173 69);
+    color: white;
+    width: 70%;
+    border-radius: 0 100px 0 0;
+    corner-right-shape: bevel;
+}
+.orange {
+    background-color: rgb(247 148 30);
+    color: white;
+    width: 75%;
+    border-radius: 0 100px 0 0;
+    corner-right-shape: bevel;
+}
+.blue {
+    background-color: rgb(28 117 188);
+    color: white;
+    width: 80%;
+    border-radius: 0 100px 0 0;
+    corner-right-shape: bevel;
+}
