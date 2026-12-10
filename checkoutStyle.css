@@ -42,7 +42,7 @@ label{
 }
 .checkoutPage{
     display: flex;
-    flex-direction: row;
+    /* flex-direction: row; */
     flex-wrap: wrap;
     justify-content: center;
     align-items: center;
@@ -83,11 +83,11 @@ input, select{
 @media screen and (max-width: 750px) {
 
     fieldset{
-        width: 82dvw;
+        width: 75dvw;
         margin: 0;
     }
-    .checkoutPage{
-        flex-direction: column;
+    .checkoutForm{
+        margin: 0;
     }
     body{
         background-image: none;
@@ -95,5 +95,7 @@ input, select{
         margin: 0;
         padding: 0;
     }
-
+    input, select{
+        margin: 2px;
+    }
 }
