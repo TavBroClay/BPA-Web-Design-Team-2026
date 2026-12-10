@@ -86,10 +86,8 @@ input, select{
         width: 82dvw;
         margin: 0;
     }
-    .checkoutPage{
-        flex-direction: column;
-        justify-content: left;
-        align-items: left;
+    .checkoutForm{
+        margin: 0;
     }
     body{
         background-image: none;
