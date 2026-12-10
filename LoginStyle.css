@@ -76,7 +76,6 @@ body{
 }
 
 @media screen and (max-width: 750px) {
-
     fieldset{
         margin-top: 10dvw;
     }
