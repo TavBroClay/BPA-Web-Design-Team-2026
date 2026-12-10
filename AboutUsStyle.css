@@ -25,6 +25,18 @@ p{
 #aboutHeading{
     color: rgb(104 173 69);
 }
+#aboutUsInfo{
+    display: flex;
+}
+#aboutUsInfo img{
+    width: 20%;
+    height: auto;
+    border-radius: 0 0 10px 0;
+}
+#aboutUsInfo p{
+    margin-left: 1rem;
+    margin-right: 1rem;
+}
 #missionHeading{
     color: rgb(247 148 30);
 }

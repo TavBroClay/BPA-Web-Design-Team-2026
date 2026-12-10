@@ -14,7 +14,7 @@
 .sumInfo button {
     margin-top: 10px;
     padding: 1.5rem;
-    background-color: rgb(79 129 189);
+    background-color: rgb(28 117 188);
     border: none;
     border-radius: 15px;
     cursor: pointer;
@@ -144,7 +144,7 @@ input[name="r"]{
     border: 5px solid rgb(247 148 30);
 }
 .step3 img {
-    border: 5px solid rgb(79 129 189);
+    border: 5px solid rgb(28 117 188);
 }
 .step3 {
     margin-left: 300px;
@@ -303,9 +303,9 @@ input[name="r"]{
         justify-content: center;
     }
     .CC1, .CC2 {
-        border: 5px solid rgb(79 129 189);
+        border: 5px solid rgb(28 117 188);
     }
     .promoInfo button {
-        background-color: rgb(79 129 189);
+        background-color: rgb(28 117 188);
     }
 }
