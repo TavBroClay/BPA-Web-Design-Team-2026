@@ -183,7 +183,7 @@ input[name="r"]{
 }
 .promoInfo button {
     padding: .75rem;
-    margin: 0.25rem;
+    margin: 0 0.25rem;
     font-family: "Century Gothic", sans-serif;
     background-color: rgb(104 173 69);
     font-size: 1rem;
@@ -304,5 +304,8 @@ input[name="r"]{
     }
     .CC1, .CC2 {
         border: 5px solid rgb(79 129 189);
+    }
+    .promoInfo button {
+        background-color: rgb(79 129 189);
     }
 }
