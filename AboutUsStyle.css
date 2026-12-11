@@ -46,3 +46,12 @@ p{
 h1{
     margin-left: 1rem;
 }
+
+@media screen and (max-width:750px){
+    #aboutUsInfo{
+        display: block;
+    }
+    #officePicture{
+        min-width: 100%;
+    }
+};
