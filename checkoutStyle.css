@@ -84,14 +84,13 @@ input, select{
 
     fieldset{
         width: 80dvw;
-        margin: 0;
+        margin-left: -.5rem;
     }
     .checkoutForm{
         margin: 0;
     }
     .checkoutPage{
         margin-left: .2em;
-        justify-content: left;
     }
     .billingForm{
         margin: 0;
