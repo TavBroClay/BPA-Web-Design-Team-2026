@@ -89,6 +89,18 @@ input, select{
     .checkoutForm{
         margin: 0;
     }
+    .checkoutPage{
+        margin: 0;
+    }
+    .billingForm{
+        margin: 0;
+    }
+    .shippingForm{
+        margin:0;
+    }
+    .checkoutSection{
+        margin: 0;
+    }
     body{
         background-image: none;
         overflow: scroll;
