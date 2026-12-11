@@ -83,7 +83,7 @@ input, select{
 @media screen and (max-width: 750px) {
 
     fieldset{
-        width: 75dvw;
+        width: 78dvw;
         margin: 0;
     }
     .checkoutForm{
