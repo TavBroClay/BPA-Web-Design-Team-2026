@@ -83,10 +83,22 @@ input, select{
 @media screen and (max-width: 750px) {
 
     fieldset{
-        width: 75dvw;
-        margin: 0;
+        width: 80dvw;
+        margin-left: -.5rem;
     }
     .checkoutForm{
+        margin: 0;
+    }
+    .checkoutPage{
+        margin-left: .2em;
+    }
+    .billingForm{
+        margin: 0;
+    }
+    .shippingForm{
+        margin:0;
+    }
+    .checkoutSection{
         margin: 0;
     }
     body{
