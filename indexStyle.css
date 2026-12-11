@@ -208,6 +208,11 @@ input[name="r"]{
     margin-bottom: 0.25rem;
     border: 5px solid rgb(247 148 30);
 }
+#discover {
+    background: url("Images/Marlowby-Gray-Background.jpg") no-repeat center bottom;
+    height: 700px;
+    margin: -75px 0;
+}
 
 /* Mobile friendly */
 @media screen and (max-width: 750px) {
