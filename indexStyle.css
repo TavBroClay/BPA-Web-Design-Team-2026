@@ -211,7 +211,10 @@ input[name="r"]{
 #discover {
     background: url("Images/Marlowby-Gray-Background.jpg") no-repeat center bottom;
     height: 700px;
-    margin: -75px 0;
+    margin: -115px 0 -75px 0;
+}
+#discover h1:nth-child(1) {
+    padding-top: 150px;
 }
 
 /* Mobile friendly */
@@ -312,5 +315,13 @@ input[name="r"]{
     }
     .promoInfo button {
         background-color: rgb(28 117 188);
+    }
+    #discover {
+    background: none;
+    height: auto;
+    margin: auto;
+    }
+    #discover h1:nth-child(1) {
+    padding-top: 0;
     }
 }
