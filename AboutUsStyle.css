@@ -1,44 +1,25 @@
-.green, .orange, .blue {
-    color: white;
-    border-radius: 0 100px 0 0;
-    corner-right-shape: bevel;
+section {
+    margin: auto 400px;
 }
-.green {
-    background-color: rgb(104 173 69);
-    width: 70%;
+h1{
+    margin-left: 1rem;
 }
-.orange {
-    background-color: rgb(247 148 30);
-    width: 75%;
-}
-.blue {
-    background-color: rgb(28 117 188);
-    width: 80%;
-}
-/*p{
-    font-weight: bold;
-}*/
 #aboutHeading{
     color: rgb(104 173 69);
 }
-.welcoming, .story {
-    display: flex;
-    margin: 2rem 250px;
-    background-color: wheat;
-    border: 5px solid rgb(104 173 69);
+#aboutUsInfo img{
+    height: auto;
     border-radius: 10px;
 }
-.welcoming img{
-    width: 15%;
-    height: auto;
-    border-right: 5px solid rgb(104 173 69);
-    border-radius: 5px 0 0 5px;
+#company {
+    width: 25%;
 }
-.story img{
+#founder {
     width: 15%;
-    height: auto;
-    border-left: 5px solid rgb(104 173 69);
-    border-radius: 0 5px 5px 0;
+}
+.welcoming, .story {
+    display: flex;
+    margin: 2rem 0;
 }
 .welcomeText, .storyText {
     margin: auto 1rem;
@@ -50,23 +31,58 @@
     font-size: 25px;
     font-weight: bold;
     margin: 25px;
-    margin-top: 40px;
 }
 #missionHeading{
     color: rgb(247 148 30);
 }
+.missionText, .colorText {
+    margin: auto 5%;
+}
 #colorHeading{
     color: rgb(28 117 188);
 }
-h1{
-    margin-left: 1rem;
+#colorBox {
+    background-color: wheat;
+    border: 1px solid gray;
+    border-radius: 10px;
+    margin: 25px;
+    padding: 10px 0;
+    color: white;
+}
+#colorBox details summary {
+    padding: 10px 20px;
+    font-weight: bold;
+    margin: 5px 0;
+    transition: 2.5s;
+}
+.green, .orange, .blue {
+    border-radius: 0 100px 0 0;
+    corner-right-shape: bevel;
+}
+.green {
+    background-color: rgb(104 173 69);
+    width: 70%;
+}
+.orange {
+    background-color: rgb(247 148 30);
+    width: 80%;
+}
+.blue {
+    background-color: rgb(28 117 188);
+    width: 90%;
 }
 
+
 @media screen and (max-width:750px){
-    #aboutUsInfo{
-        display: block;
+    section {
+    margin: auto;
     }
-    #officePicture{
-        min-width: 100%;
+    #aboutUsInfo img {
+        width: 100%;
+        border-radius: 0;
+    }
+    .welcoming, .story{
+        display: block;
+        margin: 0;
     }
 };
