@@ -1,41 +1,56 @@
-.green {
-    background-color: rgb(104 173 69);
+.green, .orange, .blue {
     color: white;
-    width: 70%;
     border-radius: 0 100px 0 0;
     corner-right-shape: bevel;
+}
+.green {
+    background-color: rgb(104 173 69);
+    width: 70%;
 }
 .orange {
     background-color: rgb(247 148 30);
-    color: white;
     width: 75%;
-    border-radius: 0 100px 0 0;
-    corner-right-shape: bevel;
 }
 .blue {
     background-color: rgb(28 117 188);
-    color: white;
     width: 80%;
-    border-radius: 0 100px 0 0;
-    corner-right-shape: bevel;
 }
-p{
+/*p{
     font-weight: bold;
-}
+}*/
 #aboutHeading{
     color: rgb(104 173 69);
 }
-#aboutUsInfo{
+.welcoming, .story {
     display: flex;
+    margin: 2rem 250px;
+    background-color: wheat;
+    border: 5px solid rgb(104 173 69);
+    border-radius: 10px;
 }
-#aboutUsInfo img{
-    width: 20%;
+.welcoming img{
+    width: 15%;
     height: auto;
-    border-radius: 0 0 10px 0;
+    border-right: 5px solid rgb(104 173 69);
+    border-radius: 5px 0 0 5px;
 }
-#aboutUsInfo p{
-    margin-left: 1rem;
-    margin-right: 1rem;
+.story img{
+    width: 15%;
+    height: auto;
+    border-left: 5px solid rgb(104 173 69);
+    border-radius: 0 5px 5px 0;
+}
+.welcomeText, .storyText {
+    margin: auto 1rem;
+}
+.sumInfo {
+    text-align: center;
+}
+.sumInfo h1 {
+    font-size: 25px;
+    font-weight: bold;
+    margin: 25px;
+    margin-top: 40px;
 }
 #missionHeading{
     color: rgb(247 148 30);
