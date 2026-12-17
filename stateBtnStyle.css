@@ -48,8 +48,6 @@
 @media (max-width: 768px) {
     .stateArrows {
     display: block;
-    }
-    .stateArrows {
     left: 30px;
     background: transparent;
     font-size: 20px;
@@ -57,6 +55,12 @@
     cursor: pointer;
     padding: 0 2rem;
     z-index: 2;
+    }
+    span {
+        margin-right: 10px;
+    }
+    .true {
+        display: none;
     }
     .stateList {
         position: absolute;
@@ -72,7 +76,7 @@
         max-height: 0;
         overflow: hidden;
         visibility: hidden;
-        transition: max-height 0.4s ease, visibility 0.4s ease;
+        transition: 0.4s;
         z-index: 2;
     }
     .stateList.active {
