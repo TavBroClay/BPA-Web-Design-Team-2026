@@ -60,6 +60,12 @@ h1{
     padding: 12px 20px;
     font-size: 45px;
 }
+#colorBox details h2 {
+    margin: 0 20px;
+}
+#colorBox details hr {
+    border: 1px solid white;
+}
 #colorBox details p {
     margin: 0 20px;
     padding: 10px 0;
@@ -101,4 +107,8 @@ h1{
         border-radius: 0;
         width: 100%;
     }
+    #colorBox details summary:hover {
+    padding: 10px 20px;
+    font-size: 40px;
+}
 };
