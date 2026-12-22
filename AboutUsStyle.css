@@ -94,4 +94,11 @@ h1{
         display: block;
         margin: 0;
     }
+    #colorBox details summary {
+        font-size: 30px;
+    }
+    .green, .orange, .blue {
+        border-radius: 0;
+        width: 100%;
+    }
 };
