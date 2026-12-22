@@ -103,12 +103,15 @@ h1{
     #colorBox details summary {
         font-size: 30px;
     }
+    #colorBox details summary:hover {
+        padding: 10px 20px;
+        font-size: 30px;
+    }
+    #colorBox details h2 {
+        font-size: 22px;
+    }
     .green, .orange, .blue {
         border-radius: 0;
         width: 100%;
     }
-    #colorBox details summary:hover {
-    padding: 10px 20px;
-    font-size: 40px;
-}
 };
