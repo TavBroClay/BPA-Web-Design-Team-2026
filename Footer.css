@@ -58,4 +58,8 @@ footer hr {
         margin: 0 1rem;
         gap: 0;
     }
+    .infoGroups li a:hover{
+    font-size: 100%;
+    font-weight: normal;
+    }
 }
