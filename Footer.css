@@ -59,7 +59,7 @@ footer hr {
         gap: 0;
     }
     .infoGroups li a:hover{
-    font-size: 100%;
+    font-size: large;
     font-weight: normal;
     }
 }
